@@ -1,0 +1,13 @@
+{
+  "name": "swiftui-hig",
+  "displayName": "SwiftUI HIG",
+  "version": "1.0.0",
+  "description": "Apple's Human Interface Guidelines and App Store Review Guidelines for native Swift apps: 200+ checks tied to Apple rule IDs, a code scanner, and a local copy of Apple's guidelines you can refresh.",
+  "author": {
+    "name": "ozdemirburak",
+    "url": "https://github.com/ozdemirburak"
+  },
+  "repository": "https://github.com/ozdemirburak/swiftui-hig-skill",
+  "license": "MIT",
+  "keywords": ["hig", "human-interface-guidelines", "swiftui", "uikit", "appkit", "ios", "ipados", "macos", "watchos", "app-store-review-guidelines", "app-review", "accessibility", "liquid-glass", "apple-design", "design-review"]
+}

@@ -1,0 +1,5 @@
+---
+type: regex
+weight: 0.5
+---
+hig:[a-z0-9-]+#|asrg:\d|\b(A11Y|TYPE|COLOR|ICON|MOTION|LAYOUT|NAV|PRES|CTRL|FDBK|WRITE|CONSIST|APPLE|PRIV|TECH|REVIEW|IPAD|GLASS)-\d{2}\b

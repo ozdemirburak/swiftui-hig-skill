@@ -1,0 +1,15 @@
+{
+  "name": "swiftui-hig-skill",
+  "description": "SwiftUI HIG: Apple design reviews, audits and Swift checks for Claude Code",
+  "owner": {
+    "name": "ozdemirburak",
+    "url": "https://github.com/ozdemirburak"
+  },
+  "plugins": [
+    {
+      "name": "swiftui-hig",
+      "source": "./",
+      "description": "Build, review and audit iPhone, iPad, Mac and Apple Watch apps the way Apple's Human Interface Guidelines and App Store Review Guidelines ask."
+    }
+  ]
+}

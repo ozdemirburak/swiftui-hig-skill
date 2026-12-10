@@ -1,0 +1,22 @@
+.staging/
+.apple-old/
+.apple-trash/
+.*.tmp
+.update.lock
+.last-refresh
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+*:Zone.Identifier
+.claude/
+# Data a copied install keeps inside the skill folder
+apple/
+/skills/swiftui-hig/lessons.md
+/skills/swiftui-hig/pending.md
+/skills/swiftui-hig/CHANGELOG.md
+# Eval results, Apple's copy for the evals, local marketing assets, and Python environment
+evals/results/
+evals/.data/
+marketing/
+.venv/

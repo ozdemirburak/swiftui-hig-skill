@@ -1,0 +1,53 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 1"  # weekly: catch Apple changes that break a check's citations
+
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # The oldest Python users run: the one that comes with Xcode (/usr/bin/python3, 3.9 today).
+          # setup-python has no 3.9 build for current runners, so this job uses the runner's own copy.
+          - os: macos-latest
+            python: system
+          - os: macos-latest
+            python: "3.12"
+          - os: ubuntu-latest
+            python: "3.12"
+          - os: ubuntu-latest
+            python: "3.x"
+    env:
+      PY: ${{ matrix.python == 'system' && '/usr/bin/python3' || 'python' }}
+    steps:
+      - uses: actions/checkout@v5
+      - if: matrix.python != 'system'
+        uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: $PY --version
+      - run: $PY -m unittest discover -s tests -v
+
+  citations:
+    # Downloads Apple's current guidelines into the runner (never committed) and checks that every
+    # rule a check cites still exists and the coverage report is consistent.
+    # Needs developer.apple.com, so it runs weekly and on demand, not on every push.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python skills/swiftui-hig/scripts/update.py --data "$RUNNER_TEMP/hig-data"
+      - run: python skills/swiftui-hig/scripts/check.py --data "$RUNNER_TEMP/hig-data"

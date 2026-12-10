@@ -1,0 +1,608 @@
+rule-id	class	note
+asrg:2.3	judgment	App Store metadata content; reviewed by a person, not in code
+asrg:2.3.1	not-applicable	App Store Connect submission data, outside the app
+asrg:2.3.11	not-applicable	App Store Connect submission data, outside the app
+asrg:2.3.12	not-applicable	App Store Connect submission data, outside the app
+asrg:2.3.13	not-applicable	App Store Connect submission data, outside the app
+asrg:2.3.14	judgment	App Store metadata content; reviewed by a person, not in code
+asrg:2.3.2	judgment	App Store metadata content; reviewed by a person, not in code
+asrg:2.3.3	judgment	App Store metadata content; reviewed by a person, not in code
+asrg:2.3.4	judgment	App Store metadata content; reviewed by a person, not in code
+asrg:2.3.5	not-applicable	App Store Connect submission data, outside the app
+asrg:2.3.6	not-applicable	App Store Connect submission data, outside the app
+asrg:2.3.7	judgment	App Store metadata content; reviewed by a person, not in code
+asrg:2.3.8	judgment	App Store metadata content; reviewed by a person, not in code
+asrg:2.3.9	judgment	App Store metadata content; reviewed by a person, not in code
+asrg:2.4.2	app	energy and heat measured with Instruments, not UI code
+asrg:2.4.3	not-applicable	tvOS only
+asrg:2.5.10	not-applicable	intentionally omitted by Apple
+asrg:2.5.11	judgment	code downloading, malware and background-mode use are engineering judgment, not UI
+asrg:2.5.12	judgment	code downloading, malware and background-mode use are engineering judgment, not UI
+asrg:2.5.13	code	face-based sign-in must use LocalAuthentication; no check yet
+asrg:2.5.15	app	file pickers show Files and iCloud Drive locations
+asrg:2.5.17	code	Matter pairing through MatterSupport; not UI
+asrg:2.5.19	judgment	code downloading, malware and background-mode use are engineering judgment, not UI
+asrg:2.5.2	judgment	code downloading, malware and background-mode use are engineering judgment, not UI
+asrg:2.5.3	judgment	code downloading, malware and background-mode use are engineering judgment, not UI
+asrg:2.5.4	judgment	code downloading, malware and background-mode use are engineering judgment, not UI
+asrg:2.5.5	app	test on an IPv6-only network
+asrg:2.5.6	code	browser engine choice; not UI
+asrg:2.5.7	not-applicable	intentionally omitted by Apple
+asrg:2.5.8	judgment	code downloading, malware and background-mode use are engineering judgment, not UI
+asrg:2.5.9	code	look for hidden volume HUD tricks and blocked links; no check yet
+asrg:3	judgment	business model and policy, not UI code
+asrg:3.1.4	judgment	business model and policy, not UI code
+asrg:3.1.5	judgment	business model and policy, not UI code
+asrg:3.2	judgment	business model and policy, not UI code
+asrg:3.2.1	judgment	business model and policy, not UI code
+asrg:3.2.2	judgment	business model and policy, not UI code
+asrg:4	judgment	originality, usefulness and app category policy need human judgment
+asrg:4.1	judgment	originality, usefulness and app category policy need human judgment
+asrg:4.10	judgment	originality, usefulness and app category policy need human judgment
+asrg:4.2.1	judgment	originality, usefulness and app category policy need human judgment
+asrg:4.2.3	app	app works without another app; first-launch downloads show their size
+asrg:4.2.4	not-applicable	intentionally omitted by Apple
+asrg:4.2.5	not-applicable	intentionally omitted by Apple
+asrg:4.2.6	judgment	originality, usefulness and app category policy need human judgment
+asrg:4.2.7	judgment	originality, usefulness and app category policy need human judgment
+asrg:4.3	judgment	originality, usefulness and app category policy need human judgment
+asrg:4.4	judgment	originality, usefulness and app category policy need human judgment
+asrg:4.4.1	code	keyboard extension has a next-keyboard key and works without full access; no check yet
+asrg:4.4.2	judgment	originality, usefulness and app category policy need human judgment
+asrg:4.4.3	not-applicable	intentionally omitted by Apple
+asrg:4.5	judgment	originality, usefulness and app category policy need human judgment
+asrg:4.5.1	judgment	originality, usefulness and app category policy need human judgment
+asrg:4.5.6	code	no Apple emoji images embedded in the app; no check yet
+asrg:4.6	not-applicable	intentionally omitted by Apple
+asrg:4.7	judgment	mini apps, plug-ins and emulators policy
+asrg:4.7.1	judgment	mini apps, plug-ins and emulators policy
+asrg:4.7.2	judgment	mini apps, plug-ins and emulators policy
+asrg:4.7.3	judgment	mini apps, plug-ins and emulators policy
+asrg:4.7.4	judgment	mini apps, plug-ins and emulators policy
+asrg:4.7.5	judgment	mini apps, plug-ins and emulators policy
+asrg:5	judgment	legal and privacy policy requirements beyond UI; specifics live in 5.1.x checks
+asrg:5.1	judgment	legal and privacy policy requirements beyond UI; specifics live in 5.1.x checks
+asrg:5.1.3	judgment	legal and privacy policy requirements beyond UI; specifics live in 5.1.x checks
+asrg:5.1.4	judgment	legal and privacy policy requirements beyond UI; specifics live in 5.1.x checks
+asrg:5.2	judgment	intellectual property and endorsement claims need human judgment
+asrg:5.2.1	judgment	intellectual property and endorsement claims need human judgment
+asrg:5.2.2	judgment	intellectual property and endorsement claims need human judgment
+asrg:5.2.3	judgment	intellectual property and endorsement claims need human judgment
+asrg:5.2.4	judgment	intellectual property and endorsement claims need human judgment
+asrg:5.3	judgment	gambling, VPN and MDM eligibility is business and legal judgment
+asrg:5.3.1	judgment	gambling, VPN and MDM eligibility is business and legal judgment
+asrg:5.3.2	judgment	gambling, VPN and MDM eligibility is business and legal judgment
+asrg:5.3.3	judgment	gambling, VPN and MDM eligibility is business and legal judgment
+asrg:5.3.4	judgment	gambling, VPN and MDM eligibility is business and legal judgment
+asrg:5.4	judgment	gambling, VPN and MDM eligibility is business and legal judgment
+asrg:5.5	judgment	gambling, VPN and MDM eligibility is business and legal judgment
+asrg:5.6	not-applicable	developer conduct outside the app
+asrg:5.6.1	not-applicable	responding to App Store reviews is outside the app; FDBK-07 also cites it
+asrg:5.6.2	not-applicable	developer conduct outside the app
+asrg:5.6.3	not-applicable	developer conduct outside the app
+asrg:5.6.4	not-applicable	developer conduct outside the app
+hig:accessibility#cognitive/consider-offering-difficulty-accommodations-in-games	judgment	game difficulty design
+hig:accessibility#cognitive/optimize-your-apps-ui-for-assistive	judgment	deciding what to trim for Assistive Access is a design call
+hig:accessibility#mobility/integrate-with-siri-and-shortcuts-to	code	App Shortcuts adoption; belongs with system-experiences (SYS) App Shortcuts checks
+hig:action-sheets#best-practices/provide-a-message-only-if-necessary	judgment	Whether a message adds anything is a writing call
+hig:action-sheets#best-practices/use-action-sheets-sparingly	judgment	How often to interrupt is a product call
+hig:activity-views#best-practices/avoid-creating-duplicate-versions-of-common	code	checked by APPLE-04 (use-apple-components.md)
+hig:activity-views#best-practices/use-the-share-button-to-display	code	checked by APPLE-04 (use-apple-components.md)
+hig:activity-views#share-and-action-extensions/if-necessary-create-a-custom-interface	judgment	share extension UI design is judgment
+hig:activity-views#share-and-action-extensions/if-necessary-provide-an-image-that	app	action extension shows a symbol or clear icon in the share sheet
+hig:activity-views#share-and-action-extensions/streamline-and-limit-interaction	judgment	share extension UI design is judgment
+hig:alerts#content/if-supported-include-a-text-field	judgment	Whether input is needed to resolve the alert is a design call
+hig:alerts#content/in-all-alert-copy-be-direct	judgment	Tone of alert copy is a writing call
+hig:app-icons#appearances/use-your-light-app-icon-as	judgment	dark icon color choices
+hig:app-icons#design/consider-basing-your-icon-design-around	judgment	icon artwork
+hig:app-icons#design/include-text-only-when-its-essential	judgment	icon artwork
+hig:app-icons#design/prefer-illustrations-to-photos-and-avoid	judgment	icon artwork
+hig:app-icons#design/provide-a-visually-consistent-icon-design	judgment	icon design across platforms
+hig:app-icons#layer-design/design-a-background-that-both-stands	judgment	icon artwork in Icon Composer
+hig:app-icons#layer-design/prefer-clearly-defined-edges-in-foreground	judgment	icon artwork in Icon Composer
+hig:app-icons#layer-design/prefer-vector-graphics-when-bringing-layers	judgment	icon artwork source format
+hig:app-icons#layer-design/vary-opacity-in-foreground-layers-to	judgment	icon artwork in Icon Composer
+hig:app-icons#platform-considerations-tvos/include-a-safe-zone-to-ensure	not-applicable	tvOS only
+hig:app-icons#visionos-watchos/keep-primary-content-centered-to-avoid	judgment	icon composition
+hig:app-icons#visionos/avoid-adding-a-shape-thats-intended	not-applicable	visionOS only
+hig:app-icons#visual-effects/create-layer-groupings-to-apply-effects	judgment	icon artwork in Icon Composer
+hig:app-shortcuts#best-practices/add-flexibility-by-letting-people-choose	judgment	parameter and dialog design is voice UX judgment
+hig:app-shortcuts#best-practices/ask-for-clarification-in-response-to	judgment	parameter and dialog design is voice UX judgment
+hig:app-shortcuts#best-practices/keep-voice-interactions-simple	judgment	parameter and dialog design is voice UX judgment
+hig:app-shortcuts#best-practices/to-surface-common-types-of-app	judgment	adopting app schemas vs App Shortcuts is a product decision
+hig:apple-in-app-purchase#auto-renewable-subscriptions/call-attention-to-subscription-benefits-during	judgment	store design and business offer choices
+hig:apple-in-app-purchase#auto-renewable-subscriptions/consider-letting-people-try-your-content	judgment	store design and business offer choices
+hig:apple-in-app-purchase#auto-renewable-subscriptions/offer-a-range-of-content-choices	judgment	store design and business offer choices
+hig:apple-in-app-purchase#best-practices/design-an-integrated-shopping-experience	judgment	store design and business offer choices
+hig:apple-in-app-purchase#helping-people-manage-their-subscriptions/consider-using-the-system-provided-subscription	code	checked by APPLE-08 (use-apple-components.md)
+hig:apple-in-app-purchase#helping-people-manage-their-subscriptions/encourage-a-subscriber-to-keep-their	judgment	store design and business offer choices
+hig:apple-in-app-purchase#making-signup-effortless/in-your-tvos-app-help-people	not-applicable	tvOS only
+hig:apple-in-app-purchase#making-signup-effortless/simplify-initial-signup-by-asking-only	judgment	store design and business offer choices
+hig:apple-in-app-purchase#providing-help/consider-offering-alternative-solutions	judgment	store design and business offer choices
+hig:apple-in-app-purchase#supporting-family-sharing/aim-to-customize-your-in-app	judgment	store design and business offer choices
+hig:apple-in-app-purchase#supporting-family-sharing/help-people-understand-the-benefits-of	judgment	store design and business offer choices
+hig:apple-in-app-purchase#supporting-family-sharing/prominently-mention-family-sharing-in-places	judgment	store design and business offer choices
+hig:apple-in-app-purchase#supporting-offer-codes/clearly-explain-offer-details	judgment	store design and business offer choices
+hig:apple-in-app-purchase#supporting-offer-codes/follow-guidelines-for-creating-a-custom	not-applicable	offer code naming and promo image live in App Store Connect
+hig:apple-in-app-purchase#supporting-offer-codes/supply-an-engaging-and-informative-promotional	not-applicable	offer code naming and promo image live in App Store Connect
+hig:apple-in-app-purchase#supporting-offer-codes/tell-people-how-to-redeem-a	judgment	store design and business offer choices
+hig:apple-in-app-purchase#watchos/clearly-describe-the-differences-between-versions	judgment	store design and business offer choices
+hig:apple-in-app-purchase#watchos/consider-using-a-modal-sheet-to	judgment	store design and business offer choices
+hig:apple-in-app-purchase#watchos/make-subscription-options-easy-to-compare	app	compare watch sign-up options on a small screen
+hig:apple-pay#customizing-the-payment-sheet/for-in-store-pickup-consider-letting	judgment	checkout flow design is product judgment
+hig:apple-pay#customizing-the-payment-sheet/let-people-choose-the-shipping-method	app	shipping methods on the sheet show description, cost and dates
+hig:apple-pay#offering-apple-pay/if-you-use-a-custom-button	code	checked by APPLE-02 (use-apple-components.md)
+hig:apple-pay#offering-apple-pay/inform-search-engines-that-apple-pay	not-applicable	websites only
+hig:apple-pay#referring-to-apple-pay/when-promoting-apple-pay-in-an	not-applicable	Apple Pay marketing guidelines are a non-goal
+hig:apple-pay#streamlining-checkout/accelerate-multi-item-purchases-with-express	judgment	checkout flow design is product judgment
+hig:apple-pay#streamlining-checkout/accelerate-single-item-purchases-with-apple	judgment	checkout flow design is product judgment
+hig:apple-pay#streamlining-checkout/collect-optional-information-before-checkout-begins	judgment	checkout flow design is product judgment
+hig:apple-pay#streamlining-checkout/for-in-store-pickup-help-people	judgment	checkout flow design is product judgment
+hig:apple-pay#streamlining-checkout/gather-multiple-shipping-methods-and-destinations	judgment	checkout flow design is product judgment
+hig:apple-pay#streamlining-checkout/prefer-checkout-information-from-apple-pay	judgment	checkout flow design is product judgment
+hig:apple-pay#streamlining-checkout/provide-a-cohesive-checkout-experience	judgment	checkout flow design is product judgment
+hig:apple-pay#supporting-donations/streamline-checkout-by-offering-predefined-donation	judgment	checkout flow design is product judgment
+hig:apple-pay#using-apple-pay-buttons/always-use-the-apple-provided-api	code	checked by APPLE-02 (use-apple-components.md)
+hig:buttons#image-buttons/if-you-need-to-include-a	app	Mac image button label sits below the image
+hig:buttons#image-buttons/include-about-10-pixels-of-padding	app	Mac image button click area; measure in the running app
+hig:buttons#push-buttons/consider-supporting-spring-loading	judgment	optional Mac trackpad behavior
+hig:buttons#push-buttons/use-a-flexible-height-push-button	judgment	Mac: whether content is tall enough for a flexible-height button
+hig:buttons#visionos/avoid-creating-a-custom-button-that	not-applicable	visionOS only
+hig:buttons#visionos/choose-the-right-shape-if-you	not-applicable	visionOS only
+hig:buttons#visionos/in-general-prefer-circular-or-capsule	not-applicable	visionOS only
+hig:buttons#visionos/prefer-buttons-that-have-a-discernible	not-applicable	visionOS only
+hig:buttons#visionos/provide-enough-space-around-a-button	not-applicable	visionOS only
+hig:buttons#visionos/use-standard-controls-to-take-advantage	not-applicable	visionOS only
+hig:color#best-practices/consider-how-artwork-and-translucency-affect	judgment	visual balance of nearby colors
+hig:color#best-practices/test-your-app-on-different-devices	judgment	device and color-profile testing; white point style is optional
+hig:color#best-practices/test-your-apps-color-scheme-under	judgment	lighting-condition testing
+hig:color#color-management/provide-color-space-specific-image-and	judgment	only if P3 assets look wrong on sRGB
+hig:color#color-management/use-wide-color-to-enhance-the	judgment	when wide color helps
+hig:color#inclusive-color/consider-how-the-colors-you-use	judgment	cultural meaning of colors
+hig:color#liquid-glass-color/avoid-using-similar-colors-in-control	app	enforced by GLASS-02 in materials.md
+hig:color#liquid-glass-color/be-aware-of-the-placement-of	app	enforced by GLASS-04 in materials.md
+hig:color#tvos/avoid-using-only-color-to-indicate	not-applicable	tvOS only
+hig:color#tvos/consider-choosing-a-limited-color-palette	not-applicable	tvOS only
+hig:color#visionos/in-a-fully-immersive-experience-help	not-applicable	visionOS only
+hig:color#visionos/prefer-using-color-in-bold-text	not-applicable	visionOS only
+hig:color#visionos/use-color-sparingly-especially-on-glass	not-applicable	visionOS only
+hig:color#watchos/use-background-color-to-support-existing	judgment	whether a watch background color communicates something
+hig:context-menus#content/include-a-title-in-a-context	judgment	whether a title clarifies the menu's effect
+hig:context-menus#ios-ipados/ensure-that-your-preview-looks-good	app	preview clipping during the lift animation
+hig:context-menus#ios-ipados/in-ipados-consider-using-a-context	judgment	optional iPad create-new context menu
+hig:context-menus#ios-ipados/prefer-a-graphical-preview-that-clarifies	app	context menu preview shows the target item
+hig:context-menus#visionos/consider-using-a-context-menu-instead	not-applicable	visionOS only
+hig:context-menus#visionos/in-general-avoid-letting-a-context	not-applicable	visionOS only
+hig:controls#best-practices/offer-controls-for-actions-that-provide	judgment	which controls to offer is a product decision
+hig:controls#best-practices/use-symbol-animations-to-highlight-state	app	watch the control's symbol animate between states
+hig:controls#camera-experiences-on-a-locked-device/provide-instructions-for-adding-the-control	app	look for in-app instructions to add the camera control
+hig:controls#camera-experiences-on-a-locked-device/use-the-same-camera-ui-in	judgment	reusing the app's camera UI is a design decision
+hig:dark-mode#macos/include-some-transparency-in-custom-component	judgment	desktop tinting of custom component backgrounds
+hig:designing-for-iphone-duo#best-practices/create-a-consistent-experience-across-displays	app	Device Hub: same functions and state on outer and inner displays
+hig:designing-for-iphone-duo#vertical-controls/consider-using-the-full-display-width	judgment	Whether a view needs bars at all is a design call
+hig:designing-for-iphone-duo#vertical-controls/group-related-toolbar-items-instead-of	code	Spacer or fixedSpace inside toolbars; conflicts with toolbars advice to space text items, so no check yet
+hig:designing-for-iphone-duo#vertical-controls/keep-text-based-buttons-to-a	app	Device Hub: text-only toolbar buttons stay in a horizontal bar on Duo
+hig:designing-for-iphone-duo#vertical-controls/locate-controls-near-the-content-they	judgment	Which pane a control belongs to is a design call
+hig:designing-for-iphone-duo#vertical-controls/when-space-is-limited-preserve-either	judgment	Navigation-first or task-first compression is a product choice
+hig:dock-menus#best-practices/prefer-high-value-custom-items-for	judgment	which Dock menu items to offer is design judgment
+hig:entering-data#best-practices/as-much-as-possible-let-people	app	fields accept paste and drag and drop
+hig:entering-data#macos/consider-using-an-expansion-tooltip-to	judgment	optional expansion tooltips on Mac
+hig:generative-ai#best-practices/design-engaging-and-useful-generative-features	judgment	responsible-AI design, model choice and testing need human judgment
+hig:generative-ai#best-practices/design-your-experience-responsibly	judgment	responsible-AI design, model choice and testing need human judgment
+hig:generative-ai#best-practices/ensure-an-inclusive-experience-for-all	judgment	responsible-AI design, model choice and testing need human judgment
+hig:generative-ai#continuous-improvement/consider-ways-to-improve-your-model	judgment	responsible-AI design, model choice and testing need human judgment
+hig:generative-ai#continuous-improvement/design-flexible-adaptable-features	judgment	responsible-AI design, model choice and testing need human judgment
+hig:generative-ai#models-and-datasets/be-intentional-when-choosing-or-creating	judgment	responsible-AI design, model choice and testing need human judgment
+hig:generative-ai#models-and-datasets/thoughtfully-evaluate-model-capabilities	judgment	responsible-AI design, model choice and testing need human judgment
+hig:generative-ai#outputs/consider-offering-alternate-versions-of-results	judgment	responsible-AI design, model choice and testing need human judgment
+hig:generative-ai#outputs/reduce-unexpected-and-harmful-outcomes-with	judgment	responsible-AI design, model choice and testing need human judgment
+hig:generative-ai#outputs/strive-to-avoid-replicating-copyrighted-content	judgment	responsible-AI design, model choice and testing need human judgment
+hig:generative-ai#privacy/choose-a-model-type-that-fits	judgment	responsible-AI design, model choice and testing need human judgment
+hig:icons#best-practices/avoid-using-replicas-of-apple-hardware	judgment	artwork content
+hig:icons#best-practices/if-necessary-add-padding-to-a	judgment	optical alignment of artwork
+hig:icons#best-practices/include-text-in-your-design-only	judgment	artwork content
+hig:icons#best-practices/use-inclusive-images	judgment	artwork content
+hig:icons#document-icons/avoid-placing-important-content-in-the	judgment	macOS document icon artwork
+hig:icons#document-icons/consider-reducing-complexity-in-the-small	judgment	macOS document icon artwork
+hig:icons#document-icons/define-a-margin-that-measures-about	judgment	macOS document icon artwork
+hig:icons#document-icons/design-simple-images-that-clearly-communicate	judgment	macOS document icon artwork
+hig:icons#document-icons/designing-a-single-expressive-image-for	judgment	macOS document icon artwork
+hig:icons#document-icons/if-a-familiar-object-can-convey	judgment	macOS document icon artwork
+hig:icons#document-icons/specify-a-succinct-term-if-it	judgment	naming a document type
+hig:images#best-practices/always-test-images-on-a-range	judgment	device testing advice; ICON-06 covers missing scales
+hig:images#layered-images/always-preview-layered-images	not-applicable	tvOS layered images
+hig:images#layered-images/generally-keep-text-in-the-foreground	not-applicable	tvOS layered images
+hig:images#layered-images/identify-logical-foreground-middle-and-background	not-applicable	tvOS layered images
+hig:images#layered-images/keep-layering-simple-and-subtle	not-applicable	tvOS layered images
+hig:images#layered-images/keep-the-background-layer-opaque	not-applicable	tvOS layered images
+hig:images#layered-images/leave-a-safe-zone-around-the	not-applicable	tvOS layered images
+hig:images#layered-images/use-standard-interface-elements-to-display	not-applicable	tvOS layered images
+hig:images#resolution/in-general-design-images-at-the	judgment	artwork production process
+hig:images#spatial-photos-and-spatial-scenes/display-spatial-photos-and-spatial-scenes	not-applicable	visionOS spatial photos
+hig:images#spatial-photos-and-spatial-scenes/make-sure-spatial-photos-render-correctly	not-applicable	visionOS spatial photos
+hig:images#spatial-photos-and-spatial-scenes/prefer-displaying-larger-spatial-scenes-that	not-applicable	visionOS spatial scenes
+hig:images#spatial-photos-and-spatial-scenes/prefer-the-feathered-glass-background-effect	not-applicable	visionOS spatial photos
+hig:images#spatial-photos-and-spatial-scenes/take-visual-comfort-into-consideration-when	not-applicable	visionOS spatial photos
+hig:images#spatial-photos-and-spatial-scenes/use-spatial-scenes-in-your-app	not-applicable	visionOS spatial scenes
+hig:images#spatial-photos-and-spatial-scenes/when-displaying-immersively-prefer-minimal-ui	not-applicable	visionOS immersive display
+hig:images#visionos/create-a-layered-app-icon	not-applicable	visionOS only
+hig:images#visionos/if-you-need-to-use-rasterized	not-applicable	visionOS only
+hig:images#visionos/prefer-vector-based-art-for-2d	not-applicable	visionOS only
+hig:images#watchos/in-general-avoid-transparency-to-keep	judgment	watch asset size trade-off
+hig:images#watchos/use-autoscaling-pdfs-to-let-you	code	watchOS asset catalog PDFs with auto scaling; no watchOS checks yet
+hig:inclusion#accessibility/avoid-images-and-language-that-exclude	judgment	content of imagery and copy
+hig:inclusion#accessibility/take-a-people-first-approach-when	judgment	writing about disability
+hig:inclusion#welcoming-language/avoid-using-specialized-or-technical-terms	judgment	word choice in copy
+hig:inclusion#welcoming-language/consider-carefully-before-including-humor	judgment	tone of writing
+hig:inclusion#welcoming-language/consider-the-tone-of-your-copy	judgment	tone of writing
+hig:inclusion#welcoming-language/pay-attention-to-how-you-refer	judgment	word choice in copy
+hig:inclusion#welcoming-language/replace-colloquial-expressions-with-plain-language	judgment	word choice in copy
+hig:labels#best-practices/prefer-system-fonts	code	custom fonts on labels; typography checks territory
+hig:labels#best-practices/use-a-label-to-display-a	judgment	label versus field versus text view
+hig:labels#best-practices/use-system-provided-label-colors-to	code	fixed grays instead of label colors; color checks territory
+hig:launching#tvos/in-a-live-viewing-app-consider	not-applicable	tvOS only
+hig:launching#visionos/consider-launching-in-the-shared-space	not-applicable	visionOS only
+hig:layout#adaptability/when-necessary-scale-background-artwork-in	app	Resize windows: background art fills without letterboxing or distortion
+hig:layout#macos/avoid-displaying-content-behind-the-camera	app	Mac full screen: nothing important under the camera housing
+hig:layout#nine-column-grid/include-additional-vertical-spacing-for-titled	not-applicable	tvOS grid guidance
+hig:layout#nine-column-grid/make-partially-hidden-content-look-symmetrical	not-applicable	tvOS grid guidance
+hig:layout#nine-column-grid/use-consistent-spacing	not-applicable	tvOS grid guidance
+hig:layout#tvos/adhere-to-the-screens-safe-area	not-applicable	tvOS only
+hig:layout#tvos/include-appropriate-padding-between-focusable-elements	not-applicable	tvOS only
+hig:layout#visionos/display-supplemental-content-in-an-adjacent	not-applicable	visionOS only
+hig:layout#visionos/in-general-support-resizing	not-applicable	visionOS only
+hig:layout#visionos/include-enough-space-around-controls-for	not-applicable	visionOS only
+hig:layout#visionos/use-3d-content-sparingly-in-windows	not-applicable	visionOS only
+hig:layout#visual-hierarchy/use-progressive-disclosure-to-make-layouts	judgment	How much to show up front depends on the content
+hig:layout#watchos/support-autorotation-in-views-people-might	judgment	Which watch views people show to others is a product call
+hig:lists-and-tables#best-practices/prefer-displaying-text-in-a-list	judgment	list versus collection for the content
+hig:lists-and-tables#content/consider-ways-to-preserve-readability-of	judgment	truncation mode for narrow tables
+hig:lists-and-tables#content/keep-item-text-succinct-so-row	judgment	row text length
+hig:lists-and-tables#macos/consider-using-alternating-row-colors-in	judgment	optional alternating rows
+hig:lists-and-tables#macos/let-people-resize-columns	code	Mac Table columns with fixed widths or resizing disabled
+hig:lists-and-tables#macos/use-an-outline-view-instead-of	app	Mac hierarchical data shown in a flat table
+hig:lists-and-tables#style/choose-a-row-style-that-fits	judgment	row layout fits the information
+hig:lists-and-tables#style/choose-a-table-or-list-style	judgment	list style fits data and platform
+hig:lists-and-tables#tvos/confirm-that-images-near-a-table	not-applicable	tvOS only
+hig:lists-and-tables#watchos/constrain-the-length-of-detail-views	judgment	watchOS detail length for vertical paging
+hig:lists-and-tables#watchos/when-possible-limit-the-number-of	judgment	watchOS list length
+hig:live-activities#adding-transitions-and-animating-content-updates/animate-layout-changes	judgment	animation design judgment
+hig:live-activities#adding-transitions-and-animating-content-updates/try-to-avoid-overlapping-elements	app	watch transitions on device for collisions
+hig:live-activities#adding-transitions-and-animating-content-updates/use-animations-to-reinforce-the-information	judgment	animation design judgment
+hig:live-activities#best-practices/dont-add-elements-to-your-app	app	look for in-app arrows or hints pointing at the Dynamic Island
+hig:live-activities#best-practices/focus-on-important-information-that-people	judgment	choosing what to show is design judgment
+hig:live-activities#carplay/carefully-consider-including-buttons-or-toggles	judgment	whether to build a custom CarPlay or watch layout is a product decision
+hig:live-activities#carplay/consider-creating-a-custom-layout-if	judgment	whether to build a custom CarPlay or watch layout is a product decision
+hig:live-activities#choosing-colors/use-color-to-express-the-character	judgment	brand color use is design judgment
+hig:live-activities#compact-presentation/ensure-unified-information-and-design-of	judgment	visual unity of leading and trailing views is design judgment
+hig:live-activities#compact-presentation/focus-on-the-most-important-information	judgment	choosing what to show is design judgment
+hig:live-activities#compact-presentation/keep-content-as-narrow-as-possible	app	check spacing around the TrueDepth camera on device
+hig:live-activities#creating-live-activity-layouts/adapt-to-different-screen-sizes-and	app	verify on several iPhone sizes and presentations
+hig:live-activities#creating-live-activity-layouts/adjust-element-size-and-placement-for	judgment	layout sizing is visual judgment
+hig:live-activities#creating-live-activity-layouts/dynamically-change-the-height-of-your	judgment	layout sizing is visual judgment
+hig:live-activities#creating-live-activity-layouts/support-limited-width-presentations	app	check compact and minimal views fit a 28 pt circle in landscape; the width API is iOS 27, above baseline
+hig:live-activities#creating-live-activity-layouts/use-familiar-layouts-for-custom-views	judgment	layout sizing is visual judgment
+hig:live-activities#creating-live-activity-layouts/when-separating-a-block-of-content	judgment	layout sizing is visual judgment
+hig:live-activities#expanded-presentation/maintain-the-relative-placement-of-elements	judgment	visual unity of leading and trailing views is design judgment
+hig:live-activities#expanded-presentation/wrap-content-tightly-around-the-truedepth	app	check spacing around the TrueDepth camera on device
+hig:live-activities#lock-screen-presentation/dont-replicate-notification-layouts	judgment	layout originality is design judgment
+hig:live-activities#minimal-presentation/ensure-that-your-live-activity-is	judgment	choosing what to show is design judgment
+hig:live-activities#offering-interactivity/consider-letting-people-respond-to-event	judgment	which actions to offer is design judgment
+hig:live-activities#offering-interactivity/focus-on-simple-direct-actions	judgment	which actions to offer is design judgment
+hig:live-activities#presentation/start-with-the-iphone-design-then	judgment	design process advice
+hig:live-activities#standby-presentation/consider-using-the-default-background-color	judgment	background choice in StandBy is design judgment
+hig:live-activities#standby-presentation/update-your-layout-for-standby	app	check the StandBy layout and asset scale on device
+hig:live-activities#starting-updating-and-ending-a-live-activity/let-people-track-multiple-events-efficiently	judgment	one rotating activity vs several is a product decision
+hig:live-activities#watchos/carefully-consider-including-buttons-or-toggles	judgment	whether to build a custom CarPlay or watch layout is a product decision
+hig:live-activities#watchos/consider-creating-a-custom-watchos-layout	judgment	whether to build a custom CarPlay or watch layout is a product decision
+hig:live-activities#watchos/focus-on-essential-information-and-significant	judgment	choosing what to show is design judgment
+hig:loading#best-practices/if-loading-takes-an-unavoidably-long	judgment	content to show during long loads
+hig:loading#best-practices/improve-installation-and-launch-time-by	judgment	whether Background Assets suits the app
+hig:loading#showing-progress/for-games-consider-creating-a-custom	judgment	games: custom loading view
+hig:managing-accounts#deleting-accounts/consider-letting-people-schedule-account-deletion	judgment	optional scheduled deletion
+hig:managing-accounts#tv-provider-accounts/avoid-displaying-a-sign-out-option	app	TV provider apps: no sign-out when signed in at system level
+hig:managing-accounts#tv-provider-accounts/never-instruct-people-to-sign-out	app	TV provider apps: no sign-out instructions via privacy settings
+hig:managing-accounts#tvos/minimize-data-entry	not-applicable	tvOS only
+hig:managing-accounts#tvos/prefer-letting-people-use-another-device	not-applicable	tvOS only
+hig:managing-accounts#tvos/when-people-are-signed-in-to	not-applicable	tvOS only
+hig:materials#macos/choose-when-to-allow-vibrancy-in	judgment	Mac vibrancy in custom views
+hig:materials#visionos/if-necessary-choose-materials-that-help	not-applicable	visionOS only
+hig:materials#visionos/prefer-translucency-to-opaque-colors-in	not-applicable	visionOS only
+hig:menus#icons/use-menu-item-icons-sparingly-and	judgment	whether an icon clarifies an item
+hig:menus#in-game-menus/let-players-navigate-in-game-menus	judgment	games: default input method for custom menus
+hig:menus#in-game-menus/make-sure-your-menus-remain-easy	judgment	games: scaled in-game menus stay readable
+hig:menus#ios-ipados/choose-a-small-or-medium-menu	judgment	whether a compact top row suits the actions
+hig:menus#ios-ipados/large-the-default	judgment	descriptive bullet about the default layout, not a guideline
+hig:menus#organization/prefer-keeping-all-logically-related-commands	judgment	grouping by meaning
+hig:menus#submenus/prefer-using-a-submenu-to-indenting	code	NSMenuItem indentationLevel above 0
+hig:menus#submenus/use-submenus-sparingly	judgment	when a submenu is worth it
+hig:menus#toggled-items/consider-offering-a-menu-item-that	judgment	a Plain-style reset item when it helps
+hig:menus#toggled-items/if-necessary-display-both-menu-items	judgment	one toggled item or two items
+hig:menus#toggled-items/include-a-verb-if-a-changeable	judgment	whether a state label reads as an action
+hig:menus#visionos/prefer-displaying-a-menu-near-the	not-applicable	visionOS only
+hig:menus#visionos/prefer-the-subtle-breakthrough-effect-in	not-applicable	visionOS only
+hig:modality#best-practices/aim-to-keep-modal-tasks-simple	judgment	Modal task scope is a design call
+hig:modality#best-practices/present-content-modally-only-when-theres	judgment	Whether a task needs a modal is a design call
+hig:motion#leveraging-platform-capabilities/let-people-customize-the-visual-experience	judgment	game graphics settings
+hig:motion#leveraging-platform-capabilities/make-sure-your-games-motion-looks	judgment	game frame-rate defaults
+hig:motion#providing-feedback/consider-using-animated-symbols-where-it	judgment	where a symbol animation would help
+hig:motion#visionos/as-much-as-possible-avoid-displaying	not-applicable	visionOS only
+hig:motion#visionos/avoid-showing-objects-that-oscillate-in	not-applicable	visionOS only
+hig:motion#visionos/consider-giving-people-a-stationary-frame	not-applicable	visionOS only
+hig:motion#visionos/consider-using-fades-when-you-need	not-applicable	visionOS only
+hig:motion#visionos/help-people-remain-comfortable-when-showing	not-applicable	visionOS only
+hig:motion#visionos/in-general-avoid-letting-people-rotate	not-applicable	visionOS only
+hig:multitasking#best-practices/use-notifications-sparingly	judgment	Which background completions deserve a notification is a product call
+hig:multitasking#visionos/avoid-interfering-with-the-system-provided	not-applicable	visionOS only
+hig:multitasking#visionos/be-prepared-for-situations-where-your	not-applicable	visionOS only
+hig:multitasking#visionos/dont-pause-a-windows-video-playback	not-applicable	visionOS only
+hig:notifications#best-practices/avoid-sending-a-notification-that-tells	judgment	message quality and sending policy; server-side or writing judgment
+hig:notifications#best-practices/avoid-sending-multiple-notifications-for-the	judgment	message quality and sending policy; server-side or writing judgment
+hig:notifications#best-practices/provide-concise-informative-notifications	judgment	message quality and sending policy; server-side or writing judgment
+hig:notifications#content/consider-providing-a-sound-to-supplement	judgment	whether to add a custom sound is design judgment
+hig:notifications#double-tap/keep-double-tap-in-mind-when	judgment	action order for double tap is design judgment
+hig:notifications#long-looks/at-the-minimum-provide-a-static	code	watchOS notification scene with static and dynamic interface; no check yet
+hig:notifications#long-looks/choose-a-background-appearance-for-the	judgment	watchOS long-look design is judgment
+hig:notifications#long-looks/choose-a-background-color-for-the	judgment	watchOS long-look design is judgment
+hig:notifications#long-looks/consider-using-a-rich-custom-long	judgment	watchOS long-look design is judgment
+hig:notifications#long-looks/provide-up-to-four-custom-actions	code	count actions per UNNotificationCategory (four or fewer); no check yet
+hig:notifications#short-looks/avoid-using-a-short-look-as	judgment	watchOS short-look content is design judgment
+hig:offering-help#best-practices/avoid-bloating-your-help-content-by	judgment	help explains app-specific tasks only
+hig:offering-help#best-practices/let-your-apps-tasks-inform-the	judgment	kind of help per task
+hig:offering-help#best-practices/make-sure-all-help-content-is	judgment	inclusive help content
+hig:offering-help#creating-tips/use-buttons-to-direct-people-to	judgment	optional tip actions
+hig:offering-help#creating-tips/use-the-most-appropriate-tip-type	judgment	popover versus inline tip
+hig:offering-help#macos-visionos/consider-offering-context-sensitive-tooltips	judgment	state-dependent tooltips
+hig:offering-help#macos-visionos/describe-only-the-control-that-people	judgment	tooltip scope
+hig:onboarding#additional-content/dont-let-large-downloads-hinder-onboarding	judgment	bundled versus downloaded content
+hig:onboarding#best-practices/teach-through-interactivity	judgment	interactive onboarding
+hig:page-controls#tvos/use-page-controls-on-collections-of	not-applicable	tvOS only
+hig:page-controls#watchos/consider-limiting-the-content-of-an	judgment	Page length on the watch depends on the content
+hig:panels#best-practices/prefer-simple-adjustment-controls-in-a	judgment	panel use and HUD content are design judgment
+hig:panels#best-practices/use-a-panel-to-give-people	judgment	panel use and HUD content are design judgment
+hig:panels#hud-style-panels/keep-huds-small	judgment	panel use and HUD content are design judgment
+hig:panels#hud-style-panels/maintain-one-panel-style-when-your	app	HUD style stays the same in and out of full screen
+hig:panels#hud-style-panels/use-color-sparingly-in-huds	judgment	panel use and HUD content are design judgment
+hig:pickers#best-practices/consider-providing-less-granularity-when-specifying	judgment	whether a minute interval suits the task
+hig:pickers#best-practices/consider-using-a-picker-to-offer	judgment	list length suits a picker
+hig:pickers#best-practices/use-predictable-and-logically-ordered-values	app	picker values in a predictable order
+hig:playing-haptics#best-practices/use-haptics-consistently-throughout-your-app	code	enforced by CONSIST-05 in consistency.md
+hig:popovers#best-practices/avoid-using-a-popover-to-show	app	Warnings appear in alerts, not popovers
+hig:popovers#best-practices/consider-using-popovers-when-you-want	judgment	Popover versus panel or sidebar is a layout call
+hig:popovers#best-practices/provide-a-smooth-transition-when-changing	app	Popover size changes animate rather than jump
+hig:popovers#best-practices/use-a-close-button-for-confirmation	judgment	Whether a Close button clarifies anything is a design call
+hig:popovers#best-practices/use-a-popover-to-expose-a	judgment	How much belongs in a popover is a design call
+hig:popovers#best-practices/when-possible-let-people-close-one	app	iPad and Mac: one tap on another bar button closes the open popover and opens the next
+hig:popovers#detached-popover/consider-letting-people-detach-a-popover	judgment	Whether a Mac popover should detach is a design call
+hig:popovers#detached-popover/make-minimal-appearance-changes-to-a	app	A detached Mac popover looks like the attached one
+hig:privacy#best-practices/adopt-system-defined-privacy-protections-and	judgment	system privacy and security features
+hig:privacy#best-practices/process-data-on-the-device-where	judgment	on-device processing
+hig:privacy#location-button/consider-customizing-the-location-button-to	judgment	location button styling
+hig:privacy#macos/avoid-making-assumptions-about-who-is	judgment	Mac fast user switching
+hig:privacy#macos/protect-peoples-data-with-app-sandboxing	code	Mac entitlements include com.apple.security.app-sandbox
+hig:privacy#macos/sign-your-app-with-a-valid	not-applicable	Developer ID signing is distribution, not app code
+hig:ratings-and-reviews#best-practices/weigh-the-benefits-of-resetting-your	not-applicable	App Store Connect rating reset, outside the app
+hig:right-to-left#controls/visually-balance-adjacent-latin-and-rtl	judgment	Font size balance between scripts is a typographic call
+hig:right-to-left#interface-icons/before-merely-flipping-a-complex-custom	judgment	Component-by-component icon flipping needs a designer
+hig:right-to-left#interface-icons/consider-creating-a-localized-version-of	judgment	Whether an icon with text needs localized variants is a design call
+hig:right-to-left#numbers-and-characters/dont-reverse-the-order-of-numerals	app	RTL pseudolanguage: digits inside a number keep their order
+hig:right-to-left#numbers-and-characters/reverse-the-order-of-numerals-that	app	RTL pseudolanguage: numbered scales and sequences reverse with their control
+hig:right-to-left#text-alignment/align-a-paragraph-based-on-its	app	RTL pseudolanguage: paragraphs align to their own language
+hig:scroll-views#best-practices/consider-supporting-page-by-page-scrolling	judgment	Whether paging suits the content is a design call
+hig:scroll-views#best-practices/if-you-support-zoom-set-appropriate	code	minimumZoomScale and maximumZoomScale set to sensible bounds
+hig:scroll-views#best-practices/in-some-cases-scroll-automatically-to	app	Find, insertion point and selection scroll into view only as far as needed
+hig:scroll-views#best-practices/make-it-apparent-when-content-is	judgment	How to hint at more content depends on the layout
+hig:scroll-views#look-to-scroll/avoid-using-look-to-scroll-for	not-applicable	visionOS Look to Scroll
+hig:scroll-views#look-to-scroll/define-clear-scroll-areas-within-your	not-applicable	visionOS Look to Scroll
+hig:scroll-views#look-to-scroll/if-your-app-uses-custom-scroll	not-applicable	visionOS Look to Scroll
+hig:scroll-views#look-to-scroll/maintain-consistency-across-content	not-applicable	visionOS Look to Scroll
+hig:scroll-views#look-to-scroll/support-look-to-scroll-for-reading	not-applicable	visionOS Look to Scroll
+hig:scroll-views#macos/if-necessary-use-small-or-mini	judgment	Panel scroller size is a density call
+hig:scroll-views#visionos/if-necessary-account-for-the-size	not-applicable	visionOS only
+hig:scroll-views#watchos/when-displaying-paged-content-consider-limiting	judgment	Page length on the watch depends on the content
+hig:search-fields#best-practices/consider-letting-people-filter-search-results	judgment	Whether filters help depends on the data
+hig:search-fields#best-practices/simplify-search-results	judgment	Result ranking and grouping are content calls
+hig:search-fields#ipados-macos/include-search-at-the-top-of	judgment	Sidebar filter versus toolbar search is a layout call
+hig:search-fields#scope-bars-and-tokens/consider-pairing-tokens-with-search-suggestions	judgment	Pairing tokens with suggestions is a design call
+hig:search-fields#scope-bars-and-tokens/use-tokens-to-filter-by-common	judgment	Which terms deserve tokens is a product call
+hig:search-fields#search-as-an-inline-field/place-search-as-an-inline-field	judgment	Inline or global search depends on the scope relationship
+hig:search-fields#search-in-a-toolbar/place-search-at-the-top-when	judgment	Top or bottom placement depends on what sits at the bottom of the screen
+hig:search-fields#tvos/provide-suggestions-to-make-searching-easier	not-applicable	tvOS only
+hig:searching#best-practices/aim-to-make-your-apps-content	judgment	One search location or several local searches is a product call
+hig:searching#systemwide-search/define-metadata-for-custom-file-types	code	Exported custom UTTypes without a Spotlight importer (CSImportExtension)
+hig:searching#systemwide-search/implement-a-quick-look-generator-if	code	Exported custom UTTypes without a Quick Look preview extension
+hig:searching#systemwide-search/make-your-apps-content-searchable-in	judgment	Which content to index in Spotlight is a product call
+hig:searching#systemwide-search/prefer-using-the-system-provided-open	code	Custom file browsers instead of fileImporter, UIDocumentPickerViewController or NSOpenPanel
+hig:searching#systemwide-search/use-spotlight-to-offer-advanced-file	judgment	Whether in-app Spotlight queries help depends on the app
+hig:segmented-controls#best-practices/consider-a-segmented-control-when-its	judgment	when grouping or selection state matters
+hig:segmented-controls#best-practices/in-general-keep-segment-size-consistent	app	segments of equal width
+hig:segmented-controls#content/as-much-as-possible-use-content	app	segment content of similar size
+hig:segmented-controls#macos/consider-supporting-spring-loading	judgment	optional Mac trackpad behavior
+hig:segmented-controls#macos/consider-using-introductory-text-to-clarify	judgment	Mac: introductory text or labels
+hig:segmented-controls#tvos/avoid-putting-other-focusable-elements-close	not-applicable	tvOS only
+hig:segmented-controls#tvos/consider-using-a-split-view-instead	not-applicable	tvOS only
+hig:settings#best-practices/aim-to-provide-default-settings-that	judgment	quality of defaults
+hig:settings#general-settings/put-general-infrequently-changed-settings-in	judgment	what belongs in the settings area
+hig:sf-symbols#animations/consider-your-apps-tone-when-adding	judgment	brand tone
+hig:sf-symbols#custom-symbols/assign-negative-side-margins-to-your	judgment	custom symbol authoring in the SF Symbols app
+hig:sf-symbols#custom-symbols/avoid-making-custom-symbols-that-include	judgment	custom symbol authoring in the SF Symbols app
+hig:sf-symbols#custom-symbols/dont-design-replicas-of-apple-products	judgment	artwork content
+hig:sf-symbols#custom-symbols/optimize-layers-to-use-animations-with	judgment	custom symbol authoring in the SF Symbols app
+hig:sf-symbols#custom-symbols/test-animations-for-custom-symbols	judgment	custom symbol authoring in the SF Symbols app
+hig:sf-symbols#rendering-modes/confirm-that-a-symbols-rendering-mode	app	check each symbol's rendering mode on its real background
+hig:sf-symbols#variable-color/use-variable-color-to-communicate-change	judgment	choice of variable color vs hierarchical
+hig:sheets#best-practices/use-a-nonmodal-view-when-you	judgment	Modal versus nonmodal sheet depends on the workflow
+hig:sheets#macos/let-people-interact-with-other-app	code	NSApp.runModal blocks other windows; use beginSheet or SwiftUI .sheet
+hig:sheets#macos/present-a-sheet-in-a-reasonable	app	Mac sheets open at a size that fits their content
+hig:sheets#macos/use-a-panel-instead-of-a	judgment	Panel versus sheet depends on the repeat-and-observe workflow
+hig:sheets#visionos/avoid-displaying-a-sheet-that-emerges	not-applicable	visionOS only
+hig:sheets#visionos/present-a-sheet-in-a-default	not-applicable	visionOS only
+hig:sheets#watchos/if-you-change-the-default-label	app	watchOS sheets: a changed dismiss label is an SF Symbol, not a title-like word
+hig:sheets#watchos/keep-sheet-interactions-brief-and-occasional	judgment	How often a watch sheet appears is a product call
+hig:sheets#watchos/use-a-sheet-only-when-your	judgment	Sheet versus alert on the watch depends on the content
+hig:sidebars#best-practices/extend-visually-rich-content-beneath-the	app	iOS 26 and macOS 26: rich content extends under the floating sidebar
+hig:sidebars#best-practices/group-hierarchy-with-disclosure-controls-if	judgment	When to collapse sidebar groups depends on the content
+hig:sidebars#best-practices/if-you-need-to-include-two	judgment	Group label wording is a writing call
+hig:sidebars#visionos/if-your-apps-hierarchy-is-deep	not-applicable	visionOS only
+hig:sign-in-with-apple#button-size-and-corner-radius/adjust-the-corner-radius-to-match	app	button drawing (APPLE-03 area): corner radius matches other buttons
+hig:sign-in-with-apple#custom-buttons-with-a-logo-and-text/choose-the-format-of-the-logo	app	custom button drawing (APPLE-03 area): logo file format
+hig:sign-in-with-apple#custom-buttons-with-a-logo-and-text/inset-the-logo-if-necessary	app	custom button drawing (APPLE-03 area): logo inset
+hig:sign-in-with-apple#custom-buttons-with-a-logo-and-text/keep-the-title-and-logo-vertically	app	custom button drawing (APPLE-03 area): vertical alignment
+hig:sign-in-with-apple#custom-buttons-with-a-logo-and-text/maintain-a-minimum-margin-between-the	app	custom button drawing (APPLE-03 area): trailing margin
+hig:sign-in-with-apple#custom-buttons-with-a-logo-and-text/maintain-the-minimum-button-size-and	app	custom button drawing (APPLE-03 area): minimum size
+hig:sign-in-with-apple#custom-logo-only-buttons/choose-the-format-of-the-logo	app	custom button drawing (APPLE-03 area): logo-only file format
+hig:sign-in-with-apple#custom-logo-only-buttons/dont-add-horizontal-padding-to-a	app	custom button drawing (APPLE-03 area): logo-only padding
+hig:sign-in-with-apple#custom-logo-only-buttons/maintain-a-minimum-margin-around-the	app	custom button drawing (APPLE-03 area): logo-only margin
+hig:sign-in-with-apple#custom-logo-only-buttons/use-a-mask-to-change-the	app	custom button drawing (APPLE-03 area): logo-only mask
+hig:sign-in-with-apple#offering-sign-in-with-apple/consider-letting-people-link-an-existing	judgment	optional account linking
+hig:sign-in-with-apple#offering-sign-in-with-apple/if-you-require-an-account-ask	judgment	account setup before sign-in options
+hig:sliders#best-practices/customize-a-sliders-appearance-if-it	judgment	whether slider customization adds value
+hig:sliders#macos/choose-a-slider-style-that-matches	judgment	linear versus circular slider
+hig:sliders#macos/consider-adding-labels-to-tick-marks	judgment	whether tick labels help
+hig:sliders#macos/consider-giving-live-feedback-as-the	judgment	optional live feedback
+hig:sliders#macos/consider-using-a-label-to-introduce	judgment	optional introductory slider label
+hig:sliders#macos/use-tick-marks-to-increase-clarity	judgment	whether tick marks help
+hig:sliders#visionos/prefer-horizontal-sliders	not-applicable	visionOS only
+hig:sliders#watchos/if-necessary-create-custom-glyphs-to	judgment	watchOS slider glyphs
+hig:split-views#best-practices/consider-letting-people-drag-and-drop	judgment	Whether drag between panes makes sense depends on the data
+hig:split-views#ios/prefer-using-a-split-view-in	app	iPhone portrait: no side-by-side panes at compact width
+hig:split-views#tvos/choose-a-split-view-layout-that	not-applicable	tvOS only
+hig:split-views#tvos/choose-the-titles-alignment-based-on	not-applicable	tvOS only
+hig:split-views#tvos/display-a-single-title-above-a	not-applicable	tvOS only
+hig:split-views#visionos/to-display-supplementary-information-prefer-a	not-applicable	visionOS only
+hig:split-views#watchos/automatically-display-the-most-relevant-detail	judgment	What is most relevant at launch is a product call
+hig:steppers#macos/for-large-value-ranges-consider-supporting	judgment	optional Shift-click increments
+hig:tab-bars#tvos/be-aware-of-tab-bar-scrolling	not-applicable	tvOS only
+hig:tab-bars#tvos/in-a-live-viewing-app-organize	not-applicable	tvOS only
+hig:tab-bars#visionos/if-it-makes-sense-in-your	not-applicable	visionOS only
+hig:tab-bars#visionos/supply-a-symbol-and-a-text	not-applicable	visionOS only
+hig:tab-views#anatomy/in-general-inset-a-tab-view	app	Mac tab view inset from the window edges
+hig:tab-views#best-practices/avoid-providing-more-than-six-tabs	app	Mac tab view: six tabs at most
+hig:tab-views#best-practices/avoid-using-a-pop-up-button	app	Mac: panes switched with tabs, not a pop-up button, unless there are many
+hig:tab-views#best-practices/make-sure-the-controls-within-a	judgment	Pane-scoped controls depend on what each pane does
+hig:tab-views#best-practices/provide-a-label-for-each-tab	app	Mac tab view: noun labels in title case
+hig:tab-views#best-practices/use-a-tab-view-to-present	judgment	Whether panes are closely related is a content call
+hig:text-fields#best-practices/adjust-line-breaks-according-to-the	judgment	wrap or truncate per field
+hig:text-fields#best-practices/consider-using-an-expansion-tooltip-to	judgment	optional expansion tooltips
+hig:text-fields#best-practices/evenly-space-multiple-text-fields	app	field spacing and widths in forms
+hig:text-fields#best-practices/to-the-extent-possible-match-the	judgment	field width suits expected text
+hig:text-fields#best-practices/use-a-text-field-to-request	judgment	text field versus text view by length
+hig:text-fields#ios-ipados/display-a-clear-button-in-the	app	text fields offer a trailing Clear button
+hig:text-fields#ios-ipados/use-images-and-buttons-to-provide	judgment	leading and trailing field accessories
+hig:text-fields#macos/consider-using-a-combo-box-if	judgment	Mac: combo box when text pairs with choices
+hig:the-menu-bar#app-specific-menus/aim-to-list-app-specific-menus	judgment	menu placement of Find and app menu order are design judgment
+hig:the-menu-bar#best-practices/represent-menu-item-actions-with-familiar	app	menu item icons should match the system's for common actions
+hig:the-menu-bar#edit-menu/determine-whether-find-menu-items-belong	judgment	menu placement of Find and app menu order are design judgment
+hig:toggles#best-practices/clearly-identify-the-setting-view-or	judgment	context makes the toggle's target clear
+hig:toggles#checkboxes/accurately-reflect-a-checkboxs-state-in	app	Mac: parent checkbox shows mixed state
+hig:toggles#checkboxes/consider-using-a-label-to-introduce	judgment	Mac: introductory label for a checkbox group
+hig:toggles#checkboxes/consider-using-radio-buttons-if-you	judgment	Mac: radio buttons for more than two options
+hig:toggles#checkboxes/use-a-checkbox-instead-of-a	judgment	Mac: checkboxes for setting hierarchies
+hig:toggles#ios-ipados/avoid-supplying-a-label-that-explains	judgment	icon toggle button needs no explanatory label
+hig:toggles#radio-buttons/avoid-listing-too-many-radio-buttons	app	Mac: more than about five radio buttons
+hig:toggles#radio-buttons/prefer-a-set-of-radio-buttons	judgment	Mac: radio buttons for exclusive choices
+hig:toggles#radio-buttons/to-present-a-single-setting-that	judgment	Mac: checkbox for a single on/off setting
+hig:toggles#radio-buttons/use-consistent-spacing-when-you-display	app	Mac: horizontal radio spacing
+hig:toggles#switches/in-general-dont-replace-a-checkbox	judgment	Mac: keep existing checkboxes
+hig:toggles#switches/prefer-a-switch-for-settings-that	judgment	Mac: switch versus checkbox weight
+hig:toggles#switches/within-a-grouped-form-consider-using	judgment	Mac: mini switch in grouped forms
+hig:toolbars#item-groupings/group-toolbar-items-logically-by-function	judgment	Grouping by function and frequency is a design call
+hig:toolbars#item-groupings/keep-actions-with-text-labels-separate	app	Text-labeled items aren't flush against symbol items or each other
+hig:toolbars#item-groupings/keep-consistent-groupings-and-placement-across	app	Compare iPad and Mac toolbars: same groups in the same places
+hig:toolbars#item-groupings/minimize-the-number-of-groups	app	Count toolbar groups: aim for three at most
+hig:toolbars#visionos/avoid-creating-a-vertical-toolbar	not-applicable	visionOS only
+hig:toolbars#visionos/avoid-using-a-pull-down-menu	not-applicable	visionOS only
+hig:toolbars#visionos/if-your-app-can-enter-a	not-applicable	visionOS only
+hig:toolbars#visionos/prefer-using-a-system-provided-toolbar	not-applicable	visionOS only
+hig:toolbars#visionos/try-to-prevent-windows-from-resizing	not-applicable	visionOS only
+hig:toolbars#watchos/use-a-scrolling-toolbar-button-for	judgment	Which watch action earns a scrolling toolbar button is a product call
+hig:typography#ensuring-legibility/test-legibility-in-different-contexts	judgment	testing advice; TYPE-03 and A11Y-07 carry the checkable parts
+hig:typography#using-system-fonts/if-necessary-adjust-tracking-in-interface	not-applicable	applies to design mockups; the running app tracks automatically
+hig:typography#visionos/if-you-need-to-display-text	not-applicable	visionOS only
+hig:typography#visionos/in-general-prefer-2d-text	not-applicable	visionOS only
+hig:typography#visionos/keep-text-facing-people-as-much	not-applicable	visionOS only
+hig:typography#visionos/make-sure-text-looks-good-and	not-applicable	visionOS only
+hig:typography#visionos/maximize-the-contrast-between-text-and	not-applicable	visionOS only
+hig:virtual-keyboards#custom-input-views/make-sure-your-custom-input-view	judgment	custom input view justified
+hig:virtual-keyboards#custom-input-views/play-the-standard-keyboard-sound-while	code	custom input view calls playInputClick and adopts UIInputViewAudioFeedback
+hig:virtual-keyboards#custom-keyboards/avoid-duplicating-system-provided-keyboard-features	app	keyboard extension repeats Globe or Dictation keys
+hig:virtual-keyboards#custom-keyboards/consider-providing-a-keyboard-tutorial-in	judgment	optional keyboard tutorial
+hig:virtual-keyboards#custom-keyboards/provide-an-obvious-and-easy-way	code	keyboard extension honors needsInputModeSwitchKey
+hig:voiceover#visionos/be-mindful-that-custom-gestures-arent	not-applicable	visionOS only
+hig:wallet#designing-passes/design-a-pass-that-looks-great	not-applicable	pass bundle design (pass.json and images), not Swift app code
+hig:wallet#designing-passes/ensure-sufficient-contrast-between-background-and	not-applicable	pass bundle design (pass.json and images), not Swift app code
+hig:wallet#designing-passes/keep-the-pass-front-uncluttered	not-applicable	pass bundle design (pass.json and images), not Swift app code
+hig:wallet#designing-passes/make-your-pass-instantly-identifiable	not-applicable	pass bundle design (pass.json and images), not Swift app code
+hig:wallet#designing-passes/use-language-that-works-on-any	not-applicable	pass bundle design (pass.json and images), not Swift app code
+hig:wallet#displaying-order-and-fulfillment-details/avoid-sending-duplicate-notifications	not-applicable	Wallet order package content, built server-side
+hig:wallet#displaying-order-and-fulfillment-details/be-direct-and-thorough-when-describing	not-applicable	Wallet order package content, built server-side
+hig:wallet#displaying-order-and-fulfillment-details/choose-shipping-fulfillment-values-that-match	not-applicable	Wallet order package content, built server-side
+hig:wallet#displaying-order-and-fulfillment-details/clearly-describe-each-item-so-people	not-applicable	Wallet order package content, built server-side
+hig:wallet#displaying-order-and-fulfillment-details/help-people-track-their-order	not-applicable	Wallet order package content, built server-side
+hig:wallet#displaying-order-and-fulfillment-details/keep-customers-informed-through-relevant-fulfillment	not-applicable	Wallet order package content, built server-side
+hig:wallet#displaying-order-and-fulfillment-details/keep-the-fulfillment-screen-centered-on	not-applicable	Wallet order package content, built server-side
+hig:wallet#displaying-order-and-fulfillment-details/make-it-easy-for-customers-to	not-applicable	Wallet order package content, built server-side
+hig:wallet#displaying-order-and-fulfillment-details/provide-a-link-to-an-area	not-applicable	Wallet order package content, built server-side
+hig:wallet#displaying-order-and-fulfillment-details/supply-a-prioritized-list-of-your	not-applicable	Wallet order package content, built server-side
+hig:wallet#logo/avoid-inner-drop-shadows-on-logo	not-applicable	pass bundle design (pass.json and images), not Swift app code
+hig:wallet#order-tracking/in-general-keep-text-brief	not-applicable	Wallet order package content, built server-side
+hig:wallet#order-tracking/make-information-about-an-order-available	not-applicable	Wallet order package content, built server-side
+hig:wallet#order-tracking/make-it-easy-for-people-to	app	order confirmation offers adding the order to Wallet
+hig:wallet#order-tracking/provide-fulfillment-information-as-soon-as	not-applicable	Wallet order package content, built server-side
+hig:wallet#order-tracking/supply-a-high-resolution-logo-image	not-applicable	Wallet order package content, built server-side
+hig:wallet#order-tracking/supply-distinct-high-resolution-product-images	not-applicable	Wallet order package content, built server-side
+hig:wallet#order-tracking/use-clear-approachable-language-and-localize	not-applicable	Wallet order package content, built server-side
+hig:wallet#pass-images/keep-image-file-sizes-small	not-applicable	pass bundle design (pass.json and images), not Swift app code
+hig:wallet#pass-images/provide-a-pass-icon	not-applicable	pass bundle design (pass.json and images), not Swift app code
+hig:wallet#pass-images/reserve-pass-images-for-visual-content	not-applicable	pass bundle design (pass.json and images), not Swift app code
+hig:wallet#passes/help-the-system-suggest-a-pass	not-applicable	pass.json and pass web service, not Swift app code
+hig:wallet#passes/keep-passes-up-to-date	not-applicable	pass.json and pass web service, not Swift app code
+hig:wallet#passes/tell-the-system-when-your-passes	not-applicable	pass.json and pass web service, not Swift app code
+hig:wallet#passes/use-change-messages-only-for-updates	not-applicable	pass.json and pass web service, not Swift app code
+hig:widgets#adding-interactivity/offer-interactivity-while-remaining-glanceable-and	app	tap targets and clutter checked on device
+hig:widgets#adding-interactivity/offer-simple-relevant-functionality-and-reserve	judgment	how much interactivity is design judgment
+hig:widgets#best-practices/avoid-mirroring-your-widgets-appearance-within	app	look for widget look-alike cards inside the app
+hig:widgets#best-practices/balance-information-density	judgment	density balance is visual judgment
+hig:widgets#best-practices/choose-between-automatically-displaying-content-and	judgment	static vs configurable widget is a product choice
+hig:widgets#best-practices/choose-simple-ideas-that-relate-to	judgment	picking the widget's idea is product judgment
+hig:widgets#best-practices/display-only-the-information-thats-directly	judgment	scope of content is design judgment
+hig:widgets#best-practices/let-people-know-when-authentication-adds	app	signed-out widget should say signing in unlocks content
+hig:widgets#best-practices/look-for-opportunities-to-surprise-and	judgment	optional delight; design judgment
+hig:widgets#best-practices/offer-widgets-in-multiple-sizes-when	judgment	which sizes add value is a design decision
+hig:widgets#best-practices/prefer-dynamic-information-that-changes-throughout	judgment	content choice; can't be seen in code
+hig:widgets#best-practices/use-brand-elements-thoughtfully	judgment	brand restraint is visual judgment
+hig:widgets#ios-ipados/offer-live-activities-to-show-real	judgment	whether to offer a Live Activity is a product decision
+hig:widgets#mounting-styles/choose-the-mounting-style-that-fits	not-applicable	visionOS only
+hig:widgets#mounting-styles/test-your-elevated-widget-designs-with	not-applicable	visionOS only
+hig:widgets#previews-and-placeholders/consider-coloring-the-add-button	judgment	optional Add button tint
+hig:widgets#thresholds-and-sizes/design-a-responsive-layout-that-shows	not-applicable	visionOS only
+hig:widgets#thresholds-and-sizes/display-content-in-a-way-that	not-applicable	visionOS only
+hig:widgets#thresholds-and-sizes/offer-widget-family-sizes-that-fit	not-applicable	visionOS only
+hig:widgets#treatment-styles/choose-the-glass-style-for-information	not-applicable	visionOS only
+hig:widgets#treatment-styles/choose-the-paper-style-for-a	not-applicable	visionOS only
+hig:widgets#updating-widget-content/use-animated-transitions-to-bring-attention	judgment	how to animate updates is motion design judgment
+hig:widgets#using-color/use-color-to-enhance-a-widgets	judgment	color restraint is visual judgment
+hig:widgets#visionos/adapt-your-design-and-content-for	not-applicable	visionOS only
+hig:widgets#visionos/test-your-widgets-across-the-full	not-applicable	visionOS only
+hig:widgets#watchos/encourage-the-system-to-display-or	code	watchOS Smart Stack relevance via RelevanceKit; no check yet
+hig:widgets#watchos/provide-a-colorful-background-that-conveys	judgment	watchOS background color meaning is design judgment
+hig:windows#best-practices/choose-the-right-moment-to-open	judgment	when to open new windows is design judgment
+hig:windows#best-practices/consider-providing-the-option-to-view	judgment	when to open new windows is design judgment
+hig:windows#visionos-volumes/choose-an-alignment-that-supports-the	not-applicable	visionOS only
+hig:windows#visionos-volumes/consider-offering-high-value-content-in	not-applicable	visionOS only
+hig:windows#visionos-volumes/in-general-use-dynamic-scaling	not-applicable	visionOS only
+hig:windows#visionos-volumes/place-2d-content-so-it-looks	not-applicable	visionOS only
+hig:windows#visionos-volumes/prefer-using-a-volume-to-display	not-applicable	visionOS only
+hig:windows#visionos-volumes/take-advantage-of-the-default-baseplate	not-applicable	visionOS only
+hig:windows#visionos-windows/aim-for-an-initial-shape-that	not-applicable	visionOS only
+hig:windows#visionos-windows/choose-a-minimum-and-maximum-size	not-applicable	visionOS only
+hig:windows#visionos-windows/choose-an-initial-window-size-that	not-applicable	visionOS only
+hig:windows#visionos-windows/minimize-the-depth-of-3d-content	not-applicable	visionOS only
+hig:windows#visionos-windows/prefer-using-a-window-to-present	not-applicable	visionOS only
+hig:windows#visionos-windows/retain-the-windows-glass-background	not-applicable	visionOS only
+hig:windows#windowed/consider-letting-people-use-a-gesture	judgment	when to open new windows is design judgment
+hig:windows#windowed/make-sure-window-controls-dont-overlap	app	iPadOS windowed mode: window controls clear of toolbar items
+hig:writing#best-practices/build-language-patterns	judgment	consistent phrasing patterns
+hig:writing#best-practices/choose-the-right-delivery-method	judgment	notification versus alert versus inline
+hig:writing#getting-started/determine-your-apps-voice	judgment	voice and vocabulary
+hig:writing#getting-started/write-for-everyone	judgment	plain, inclusive language
